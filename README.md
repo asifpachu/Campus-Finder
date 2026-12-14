@@ -180,3 +180,5 @@ GEMINI_API_KEY=your_api_key
 npm run dev
 
 open on local host.
+
+@Asifpachu 2024
